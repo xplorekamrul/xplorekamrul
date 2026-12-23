@@ -21,10 +21,10 @@
 | # | Project | What it is |
 |---:|---|---|
 | 1 | [The Bangladesh Standard](https://github.com/xplorekamrul/case-studies/tree/main/01-newspaper) | Bilingual AI newsroom — publishing, verification and distribution operated as one system |
-| 2 | [SocialBridge](https://github.com/xplorekamrul/case-studies/tree/main/02-socialbridge) | Multi-provider AI social platform built as a monorepo |
+| 2 | [SocialBridge](https://github.com/xplorekamrul/case-studies/tree/main/02-socialbridge) | Social scheduler, unified inbox & CRM — 9 networks · [Live](https://social.thebangladeshstandard.com) |
 | 3 | [Miko](https://github.com/xplorekamrul/case-studies/tree/main/03-miko) | Personal AI assistant across web, Telegram, Chrome and desktop — bring your own provider |
-| 4 | [micro-pr](https://github.com/xplorekamrul/case-studies/tree/main/04-micro-pr) | Pull-request workflow tool — small, focused, review-first |
-| 5 | [Turf](https://github.com/xplorekamrul/case-studies/tree/main/05-turf) | Turf booking with manual-payment verification, waitlists and auditable cash closing |
+| 4 | [micro-pr](https://github.com/xplorekamrul/case-studies/tree/main/04-micro-pr) | MyMiko PR operations platform — 15 modules, 3 portals · [Live](https://pr.thebangladeshstandard.com/) |
+| 5 | [Turf](https://github.com/xplorekamrul/case-studies/tree/main/05-turf) | Matuail Elite Sports turf booking — verification, waitlists, closing · [Live](https://matuailsports.com/) |
 | 6 | [HRplus — Musea Foods](https://github.com/xplorekamrul/case-studies/tree/main/06-hrplus) | HRIS where hardware punches, shifts and page-wise permissions must agree |
 
 **Also documented:** [EduPlus](https://github.com/xplorekamrul/case-studies/tree/main/07-eduplus) · [Orrery Timepieces](https://github.com/xplorekamrul/case-studies/tree/main/08-orrery) · [Obokash](https://github.com/xplorekamrul/case-studies/tree/main/09-obokash) · [School Management](https://github.com/xplorekamrul/case-studies/tree/main/10-school-management) · [CourierPro](https://github.com/xplorekamrul/case-studies/tree/main/11-courierpro) · [Ighotok](https://github.com/xplorekamrul/case-studies/tree/main/12-ighotok)
